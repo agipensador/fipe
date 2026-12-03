@@ -2292,7 +2292,7 @@
             "valueKeyCopy": "130",
             "laminasKeys": "gold 683; silca hu66;",
             "laminaTextDica": "Habilitação: Por equipamento via OBDII;\nSenha: 5 digitos;\n-Em caso de confecção é preciso retirar o painel para adicionar a primeira chave",
-            "transponderImage": "CN6 ou super chip vvdi",
+            "transponderImage": "https://blogger.googleusercontent.com/img/a/AVvXsEiV0qWmZRsgaw9kCeXrI5MSefOKtCcpfs-JPw_Ej0YZ2u5EnjgjbSAp0bf5lANyFA2aKqU1h7I3O8YuLeB-z7ZR2C6-ySL9v5701n4d23wVX9OJsyOwChRVQvtNSWWplFHjY2gxRfw5aDGP2if_84ArJ2zGHlzvRZ6NewdvVSWP7Wet5mEdfVEqs130Utkz",
             "telecomandoProcedure": "Habilitação: Por equipamento;\nNão usa senha;",
             "valueKeyConfectAlarm": "380",
             "telecomandoImage": "https://blogger.googleusercontent.com/img/a/AVvXsEisrmK9tI3iJWPyk18NtmdPATg4LcqhsRpd9O7P48jEM0noGAJOLeyiOuDj61jrHdjtov7SVAzHVQ7b1n6uPFZ1GXAjPWKmPO7eL5_oamv1dkih2Op5L1DsF-xZ6c11mBkw34jgC2vYJUHYd52V3EBNUHJaclu77Kfw-cwGDjY-nQ_ikM_8m4n8zxUKI0Nh",
@@ -2300,7 +2300,7 @@
             "valueKeyConfect": "290",
             "telecomandoBatery": "cr 2032 3v",
             "valueDataKeyChip": "ID: 48; PCF: -; SÉRIE: 42;",
-            "transponderClone": "https://blogger.googleusercontent.com/img/a/AVvXsEiV0qWmZRsgaw9kCeXrI5MSefOKtCcpfs-JPw_Ej0YZ2u5EnjgjbSAp0bf5lANyFA2aKqU1h7I3O8YuLeB-z7ZR2C6-ySL9v5701n4d23wVX9OJsyOwChRVQvtNSWWplFHjY2gxRfw5aDGP2if_84ArJ2zGHlzvRZ6NewdvVSWP7Wet5mEdfVEqs130Utkz"
+            "transponderClone": "CN6 ou super chip vvdi"
           },
           "2004": {
             "transponderNomenclatura": "id48 can tp23",
